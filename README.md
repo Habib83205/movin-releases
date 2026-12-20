@@ -2,11 +2,11 @@
 
 Official signed Android APK releases for **Movin**. No source code is stored in this repository.
 
-## Latest Release: **v1.0.24** (versionCode 25)
+## Latest Release: **v1.0.25** (versionCode 26)
 
-- **Download APK:** [Movin-v1.0.24.apk](https://github.com/Habib83205/movin-releases/releases/download/v1.0.24/Movin-v1.0.24.apk)
-- **Size:** 53.77 MB (56379925 bytes)
-- **SHA-256:** `3a49e1c94e284f76f2172860f787821447e0be800f2330c3bdd80f6179eb766c`
+- **Download APK:** [Movin-v1.0.25.apk](https://github.com/Habib83205/movin-releases/releases/download/v1.0.25/Movin-v1.0.25.apk)
+- **Size:** 53.78 MB (56397118 bytes)
+- **SHA-256:** `b578b4a78dd0df1c3c45a6006b8a9341a56f8f50b72d77b1517a47c4c5d68d52`
 - **Compatibility:** Universal APK (Android 8.0+ / API 26+, `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`)
 
 ### Install Note
