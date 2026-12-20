@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.14",
-    "apkUrl":  "https://github.com/Habib83205/movin-releases/releases/download/v1.0.14/Movin-v1.0.14.apk",
-    "sizeBytes":  55041628,
-    "versionCode":  15,
-    "title":  "Movin v1.0.14",
-    "notes":  "Universal 5-Stage Semantic SMS \u0026 Notification Parser (no sender/app whitelist, Bengali Unicode \u0026 unknown banks), Bengali/Banglish/English Voice Grammar fix (accurate Money In/Out, Borrowed/Lent/Payback \u0026 clean From/To labels), pure CSS GPU navigation transitions, Goal Jars with auto-split %, Android Quick Settings Tile + App Shortcuts, Silent Daily Self-Care \u0026 7-day snapshots, Bill Spike/Hidden Fee Watchdog, Cashflow Runway, On-Device Monthly PDF Statement, detached Liquid Glass Voice orb, and cleaner launch intro."
+    "version":  "1.0.15",
+    "versionCode":  16,
+    "title":  "Movin v1.0.15",
+    "apkUrl":  "https://github.com/Habib83205/movin-releases/releases/download/v1.0.15/Movin-v1.0.15.apk",
+    "sizeBytes":  55048726,
+    "notes":  "- Accurate wallet balances for Cash In, bank credits, and newly detected accounts.\n- Smoother Home balance loop, auto-cycling wallet cards, and a cleaner Stats layout.\n- Added Goals to the quick menu, a simpler Notification Center, and everyday bug fixes."
 }
