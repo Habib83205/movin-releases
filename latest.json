@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.17",
-    "versionCode":  18,
-    "title":  "Movin v1.0.17",
-    "apkUrl":  "https://github.com/Habib83205/movin-releases/releases/download/v1.0.17/Movin-v1.0.17.apk",
-    "sizeBytes":  55915243,
-    "notes":  "- Fixed Refresh / Re-Sync balance inflation with strict SMS ID dedup and locked 5-wallet sender-first mapping.\n- Fixed old SMS appearing as recent with strict dd/MM/yyyy Asia/Dhaka timestamps.\n- Stopped bKash/MFS SMS from leaking into Bank or creating phantom wallets.\n- Improved loan/fee/Bengali parsing, proof-only bill status, and safer atomic cloud sync."
+    "version":  "1.0.18",
+    "versionCode":  19,
+    "title":  "Movin v1.0.18",
+    "apkUrl":  "https://github.com/Habib83205/movin-releases/releases/download/v1.0.18/Movin-v1.0.18.apk",
+    "sizeBytes":  55918182,
+    "notes":  "- Global cross-wallet dedup across SMS \u0026 notifications + hard block on Teletalk/telecom senders \u0026 apps.\n- Fixed negative un-checkpointed Bank, hyphenated Nagad Cash-Out/Send-Money, and completed Pathao Pay/seller payments.\n- Clear readable Cloud Sign-In error messages (no more bare Error).\n- Added This Month \u0026 1M range to Reset \u0026 Re-Sync All SMS + Export Math Audit in Settings -\u003e Cloud Sync.\n- 100% local \u0026 offline-capable (zero external AI APIs)."
 }
