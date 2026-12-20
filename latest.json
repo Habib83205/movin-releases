@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.25",
-    "versionCode":  26,
-    "title":  "Movin v1.0.25",
-    "apkUrl":  "https://github.com/Habib83205/movin-releases/releases/download/v1.0.25/Movin-v1.0.25.apk",
-    "sizeBytes":  56397118,
-    "notes":  "- Fixes bank debit-card tracking and ATM/MFS transfers: Meghna debit card alerts now update your Bank balance accurately (e.g. down to the exact paisa), and bKash/Pathao Pay top-ups, MGBL iBanking deposits, and ATM withdrawals count cleanly as transfers instead of expenses.\n- Merges paired bKash City Bank loan SMS into a single loan entry (no duplicate income), keeps Pathao Pay rides and verified cashback separate from Bank balance, and blocks promos, OTPs, and upcoming instalment reminders.\n- Aligns Total Balance, Spendable Now, and Salary-Cycle Budget Remaining identically across Home, Rebuild Complete, and Audit reports, backed by the retrained on-device parser model."
+    "version":  "1.0.26",
+    "versionCode":  27,
+    "title":  "Movin v1.0.26",
+    "apkUrl":  "https://github.com/Habib83205/movin-releases/releases/download/v1.0.26/Movin-v1.0.26.apk",
+    "sizeBytes":  56401639,
+    "notes":  "- Fixes Cloud Sync permission-denied errors by scrubbing legacy raw SMS/forbidden keys on merge, preserving immutable createdAt timestamps, aligning all sanitizer fields with the live Firestore rules, and showing the exact failing collection/document path if a request is ever rejected.\n- Fixes Reset \u0026 Re-Sync All SMS hanging on the Cloud step with strict timeouts, fail-fast batch handling, a Skip Cloud wait action after 8 seconds, and a Retry Cloud Sync button on error while keeping your local rebuild safely saved.\n- Expands Test Cloud Connection to verify read access across all 13 synced collections in addition to profile/main."
 }
