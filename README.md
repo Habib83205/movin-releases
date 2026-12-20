@@ -4,7 +4,7 @@ Official signed Android APK releases for **Movin**.
 
 ## Latest Release
 
-- **Download:** [Movin-v1.0.12.apk](https://github.com/Habib83205/movin-releases/releases/download/v1.0.12/Movin-v1.0.12.apk)
+- **Download:** [Movin-v1.0.13.apk](https://github.com/Habib83205/movin-releases/releases/download/v1.0.13/Movin-v1.0.13.apk)
 - **All Releases:** [Releases page](https://github.com/Habib83205/movin-releases/releases)
 
 ## Android Installation Note
