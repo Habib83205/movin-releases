@@ -2,20 +2,19 @@
 
 Official signed Android release downloads for **Movin** (no source code is hosted in this repository).
 
-## Latest Release: v1.0.19
+## Latest Release: v1.0.20
 
-- **Direct Download:** [Movin-v1.0.19.apk](https://github.com/Habib83205/movin-releases/releases/download/v1.0.19/Movin-v1.0.19.apk)
-- **Release Notes:** [v1.0.19](https://github.com/Habib83205/movin-releases/releases/tag/v1.0.19)
-- **Size:** 55,954,341 bytes
-- **SHA-256 (APK):** `a7af6cddface428ad624879acfece00994feca4bb4a687d891643433db4353da`
+- **Direct Download:** [Movin-v1.0.20.apk](https://github.com/Habib83205/movin-releases/releases/download/v1.0.20/Movin-v1.0.20.apk)
+- **Release Notes:** [v1.0.20](https://github.com/Habib83205/movin-releases/releases/tag/v1.0.20)
+- **Size:** 55,957,633 bytes
+- **SHA-256 (APK):** `3360d5b9f73295b7b1b8301eea09883bde628a8035b5d2784104c34007ff4df6`
 - **Minimum Android:** Android 8.0+ (API 26), target Android 16 (API 36), Universal ABIs (`arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`)
 
-## What's New in v1.0.19
-- Strictly blocks telecom/SIM offers, daily bundles, unknown-number promos, and unbacked marketplace/order alerts while keeping verified bank, MFS, loan, recharge, and e-receipt transactions.
-- Adds calm 6-stage thorough SMS verification with projected balance preview, truncation/undated warnings, and queued-event safety before anything is saved.
-- Enforces strict chronological Asia/Dhaka date integrity (Bengali meridiems, seconds, oldest-to-newest replay, undated SMS quarantined).
-- Splits duplicates into exact (always skipped) and borderline (explicit Skip / Link Existing / Add Anyway confirmation across Sync, Quick Add, Voice, and Bills).
-- Prevents refresh, rebuild, and cloud sync from inflating balances or resurrecting deleted entries, bills, or ignored SMS (with updated Firestore security rules).
+## What's New in v1.0.20
+- Fixed Firestore Android WebView transport (auto-detect long polling + single-tab persistent cache + network wake) to eliminate false offline errors.
+- Replaced `merge: false` overwrites with `merge: true` + `deleteField()` for cleared optional fields so immutable `uid` / `createdAt` fields never trigger `permission-denied`.
+- Added strict Firestore rules-safe field sanitizers, tombstone caps (500/bucket), and single-doc batch fault isolation so one bad legacy doc never blocks sync.
+- Surfaces real Cloud Sync error codes/reasons directly inside **Settings -> Cloud Sync** and auto-retries when internet returns.
 
 ## Install Note
 Enable **Install unknown apps** for your browser or file manager if prompted, and choose **Install anyway** if Play Protect shows an unrecognized-developer notice (signed with the same permanent release key for seamless in-place updates).
