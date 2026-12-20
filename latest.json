@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.19",
-    "versionCode":  20,
-    "title":  "Movin v1.0.19",
-    "apkUrl":  "https://github.com/Habib83205/movin-releases/releases/download/v1.0.19/Movin-v1.0.19.apk",
-    "sizeBytes":  55954341,
-    "notes":  "- Strictly blocks telecom/SIM offers, daily bundles, unknown-number promos, and unbacked marketplace/order alerts while keeping verified bank, MFS, loan, recharge, and e-receipt transactions.\n- Adds calm 6-stage thorough SMS verification with projected balance preview, truncation/undated warnings, and queued-event safety before anything is saved.\n- Enforces strict chronological Asia/Dhaka date integrity (Bengali meridiems, seconds, oldest-to-newest replay, undated SMS quarantined).\n- Splits duplicates into exact (always skipped) and borderline (explicit Skip / Link Existing / Add Anyway confirmation across Sync, Quick Add, Voice, and Bills).\n- Prevents refresh, rebuild, and cloud sync from inflating balances or resurrecting deleted entries, bills, or ignored SMS (with updated Firestore security rules)."
+    "version":  "1.0.20",
+    "versionCode":  21,
+    "title":  "Movin v1.0.20",
+    "apkUrl":  "https://github.com/Habib83205/movin-releases/releases/download/v1.0.20/Movin-v1.0.20.apk",
+    "sizeBytes":  55957633,
+    "notes":  "- Fixed Firestore Android WebView transport (auto-detect long polling + single-tab cache + enableNetwork wake) to eliminate false offline errors.\n- Replaced merge:false overwrites with merge:true + deleteField() so immutable uid/createdAt fields never trigger permission-denied.\n- Added strict rules-safe field sanitizers, 500/bucket tombstone caps, and single-doc batch fault isolation.\n- Shows real Cloud Sync error messages in Settings -\u003e Cloud Sync and auto-retries when online."
 }
