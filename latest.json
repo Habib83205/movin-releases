@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.20",
-    "versionCode":  21,
-    "title":  "Movin v1.0.20",
-    "apkUrl":  "https://github.com/Habib83205/movin-releases/releases/download/v1.0.20/Movin-v1.0.20.apk",
-    "sizeBytes":  55957633,
-    "notes":  "- Fixed Firestore Android WebView transport (auto-detect long polling + single-tab cache + enableNetwork wake) to eliminate false offline errors.\n- Replaced merge:false overwrites with merge:true + deleteField() so immutable uid/createdAt fields never trigger permission-denied.\n- Added strict rules-safe field sanitizers, 500/bucket tombstone caps, and single-doc batch fault isolation.\n- Shows real Cloud Sync error messages in Settings -\u003e Cloud Sync and auto-retries when online."
+    "version":  "1.0.21",
+    "versionCode":  22,
+    "title":  "Movin v1.0.21",
+    "apkUrl":  "https://github.com/Habib83205/movin-releases/releases/download/v1.0.21/Movin-v1.0.21.apk",
+    "sizeBytes":  55960521,
+    "notes":  "- Auto-recognizes real BD bank salary SMS \u0026 notifications (Meghna, MGBL, TBL-ALERT, Sonali, Pubali, BEFTN/EFT, Bengali) directly as incoming Salary instead of Manual Review.\n- Fixes outgoing Pathao Pay \u0026 PalmPay deductions being misclassified as Add Money; now logged as outgoing Expense/Payment while preserving real bank-to-MFS Add Money transfers.\n- Protects Trust Bank TBL-ALERT without loosening TBL_COMBO/TBL_DATA spam blocks.\n- Remembers manual direction \u0026 Monthly Salary corrections safely as keyword-scoped rules across Firestore and Kotlin."
 }
