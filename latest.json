@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.21",
-    "versionCode":  22,
-    "title":  "Movin v1.0.21",
-    "apkUrl":  "https://github.com/Habib83205/movin-releases/releases/download/v1.0.21/Movin-v1.0.21.apk",
-    "sizeBytes":  55960521,
-    "notes":  "- Auto-recognizes real BD bank salary SMS \u0026 notifications (Meghna, MGBL, TBL-ALERT, Sonali, Pubali, BEFTN/EFT, Bengali) directly as incoming Salary instead of Manual Review.\n- Fixes outgoing Pathao Pay \u0026 PalmPay deductions being misclassified as Add Money; now logged as outgoing Expense/Payment while preserving real bank-to-MFS Add Money transfers.\n- Protects Trust Bank TBL-ALERT without loosening TBL_COMBO/TBL_DATA spam blocks.\n- Remembers manual direction \u0026 Monthly Salary corrections safely as keyword-scoped rules across Firestore and Kotlin."
+    "version":  "1.0.22",
+    "versionCode":  23,
+    "title":  "Movin v1.0.22",
+    "apkUrl":  "https://github.com/Habib83205/movin-releases/releases/download/v1.0.22/Movin-v1.0.22.apk",
+    "sizeBytes":  55965495,
+    "notes":  "- Fixes wrong/frozen Bank balance (merged Bank to bKash transfers keeping Bank bal 0.00, per-leg timestamps \u0026 fee split, credit card vs bank separation, multi-account last4 isolation).\n- Hardens balance \u0026 direction parsing (bare zero, dotted/worded/negative balances, Remaining balance, Avl Limit/min due masking, incl. VAT guard, Cr. card/merchant-received/No refund/transferred-to-your-AC fixes).\n- Fixes SMS inbox telemetry (real blocked counts, honest READ_SMS/query errors, newest-first truncation) and Cloud Reset tombstones/concurrency/phantom wallet filtering.\n- Upgrades masked Export Math Audit diagnostics, bill title fallback stopwords, and calendar_month vs salary_to_salary reset cutoff."
 }
