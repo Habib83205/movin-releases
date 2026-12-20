@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.15",
-    "versionCode":  16,
-    "title":  "Movin v1.0.15",
-    "apkUrl":  "https://github.com/Habib83205/movin-releases/releases/download/v1.0.15/Movin-v1.0.15.apk",
-    "sizeBytes":  55048726,
-    "notes":  "- Accurate wallet balances for Cash In, bank credits, and newly detected accounts.\n- Smoother Home balance loop, auto-cycling wallet cards, and a cleaner Stats layout.\n- Added Goals to the quick menu, a simpler Notification Center, and everyday bug fixes."
+    "version":  "1.0.16",
+    "versionCode":  17,
+    "title":  "Movin v1.0.16",
+    "apkUrl":  "https://github.com/Habib83205/movin-releases/releases/download/v1.0.16/Movin-v1.0.16.apk",
+    "sizeBytes":  55915265,
+    "notes":  "- Added Reset \u0026 Re-Sync All SMS in Settings -\u003e Cloud Sync with 2-step confirm, undo snapshot, and progress screen.\n- Fixed wallet balance totals, duplicate/spam SMS blocking, loan \u0026 bill matching, and Asia/Dhaka date cycles.\n- Stronger background capture after reboot, cleaner History review badges, and free push-ready updates."
 }
