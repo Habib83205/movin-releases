@@ -1,18 +1,13 @@
 # Movin — Every penny matters
 
-Official signed Android APK releases for **Movin**.
+Official signed Android APK releases for **Movin** (releases only — no source code).
 
-## Latest Release
+## Latest Release: v1.0.14 (versionCode 15)
+- **Download:** [Movin-v1.0.14.apk](https://github.com/Habib83205/movin-releases/releases/download/v1.0.14/Movin-v1.0.14.apk)
+- **Size:** 55,041,628 bytes (~52.5 MB)
+- **Compatibility:** Android 8.0+ (minSdk 26, 	argetSdk 36, universal rm64-v8a, rmeabi-v7a, x86, x86_64)
+- **Signing Cert SHA-256:** 8e1f3e769c1da570c664149e1d9fff5eb0fe2bce6d72149cdc9e6e6ca383a26a
+- **APK File SHA-256:** e485c1a8afc14a5648736565fcba8b4e6f80a5590610f40934acb30cf0ce0943
 
-- **Download:** [Movin-v1.0.13.apk](https://github.com/Habib83205/movin-releases/releases/download/v1.0.13/Movin-v1.0.13.apk)
-- **All Releases:** [Releases page](https://github.com/Habib83205/movin-releases/releases)
-
-## Android Installation Note
-
-1. Download the latest Movin-v*.apk from the link above.
-2. When prompted, allow **Install unknown apps** for your browser or file manager.
-3. On Android 14–16 devices, **Google Play Protect** may show a prompt because Movin reads local bank/MFS SMS alerts on-device — tap **More details → Install anyway**.
-4. On Samsung One UI devices, if installation is blocked, temporarily turn off **Auto Blocker** in *Settings → Security and privacy*.
-5. Future updates download and install smoothly in place using the same release signing key.
-
-> This repository distributes compiled APK releases only.
+### Android Install Note
+Allow **Install unknown apps** for your browser or file manager, or let the built-in in-app updater download and launch the installer automatically.
