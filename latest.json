@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.24",
-    "versionCode":  25,
-    "title":  "Movin v1.0.24",
-    "apkUrl":  "https://github.com/Habib83205/movin-releases/releases/download/v1.0.24/Movin-v1.0.24.apk",
-    "sizeBytes":  56379925,
-    "notes":  "- Smarter, more accurate money tracking powered by a new on-device parser and double-entry ledger — separating real spending, transfers, loans, fees, and exact ৳0 balances with zero phantom wallets or duplicate imports.\n- Faster, more reliable background SMS and alert capture on Android 16 (plus mobile-data support) with a clean single-owner cloud sync queue and clear error diagnostics.\n- Improved privacy: raw SMS message bodies are never uploaded to the cloud — only your derived financial entries sync safely across devices."
+    "version":  "1.0.25",
+    "versionCode":  26,
+    "title":  "Movin v1.0.25",
+    "apkUrl":  "https://github.com/Habib83205/movin-releases/releases/download/v1.0.25/Movin-v1.0.25.apk",
+    "sizeBytes":  56397118,
+    "notes":  "- Fixes bank debit-card tracking and ATM/MFS transfers: Meghna debit card alerts now update your Bank balance accurately (e.g. down to the exact paisa), and bKash/Pathao Pay top-ups, MGBL iBanking deposits, and ATM withdrawals count cleanly as transfers instead of expenses.\n- Merges paired bKash City Bank loan SMS into a single loan entry (no duplicate income), keeps Pathao Pay rides and verified cashback separate from Bank balance, and blocks promos, OTPs, and upcoming instalment reminders.\n- Aligns Total Balance, Spendable Now, and Salary-Cycle Budget Remaining identically across Home, Rebuild Complete, and Audit reports, backed by the retrained on-device parser model."
 }
