@@ -1,8 +1,8 @@
 {
-    "version":  "1.0.27",
-    "versionCode":  28,
-    "title":  "Movin v1.0.27",
-    "apkUrl":  "https://github.com/Habib83205/movin-releases/releases/download/v1.0.27/Movin-v1.0.27.apk",
-    "sizeBytes":  56423767,
-    "notes":  "- Fixes all 10 Movin Ledger Audit issues (stale openingAsOf double-subtraction on ATM withdrawals, explicit ATM cash-tracking policy, cross-account balance owner isolation, Bank/MFS AddMoney \u0026 bKash-to-Bank transfer merging, Pathao Pay account isolation, scheduled loan instalment reminders, Telecharge recharge confirmation candidates, bKash reconciliation gap reporting, separate Salary Cycle vs Calendar Month, and 10 automated accounting invariants).\n- Adds non-destructive Room v1-\u003ev2 migration (MIGRATION_1_2) with sourceAccountId, destinationAccountId, balanceAccountId, dueAt, and scheduled_reminders.\n- Replaces bloated Firestore rules with clean owner-only rules (already live-published on monzo-personal).\n- NOTE: Signed with permanent PC key (SHA-256 7dba0577...); uninstall v1.0.26 once after syncing/backing up before installing v1.0.27."
+    "version":  "2.0.0",
+    "notes":  "- Final comprehensive engineering \u0026 financial stabilization across TS, Kotlin, ML, and UI.\n- Integrated offline movin_sms_clf_v1 classifier across all ingestion paths with safe local learned-sender mapping and zero phantom wallets.\n- Fixed cross-account Bank/Card-to-MFS transfers, aazbd isolation, Cash/ATM clearing accounts, Reconcile clearing-account preservation, Digital Loans, Asia/Dhaka dates, 1-to-1 EMI reminders, and Custom Rules word-boundary excludeKeywords.\n- Added free-text Sender ID + Dhaka date validation in SMS Paste, per-wallet Statement modal, and History wallet filter pills.\n- Signed with permanent key 8e1f3e76... (same key as v1.0.0-v1.0.26). If on v1.0.27 (7dba0577...), back up/sync first, uninstall v1.0.27 once, then install v2.0.0 fresh.",
+    "sizeBytes":  56622116,
+    "versionCode":  30,
+    "title":  "Movin v2.0.0",
+    "apkUrl":  "https://github.com/Habib83205/movin-releases/releases/download/v2.0.0/Movin-v2.0.0.apk"
 }
