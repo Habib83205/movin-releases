@@ -1,8 +1,8 @@
 {
-    "version":  "2.0.0",
-    "notes":  "- Final comprehensive engineering \u0026 financial stabilization across TS, Kotlin, ML, and UI.\n- Integrated offline movin_sms_clf_v1 classifier across all ingestion paths with safe local learned-sender mapping and zero phantom wallets.\n- Fixed cross-account Bank/Card-to-MFS transfers, aazbd isolation, Cash/ATM clearing accounts, Reconcile clearing-account preservation, Digital Loans, Asia/Dhaka dates, 1-to-1 EMI reminders, and Custom Rules word-boundary excludeKeywords.\n- Added free-text Sender ID + Dhaka date validation in SMS Paste, per-wallet Statement modal, and History wallet filter pills.\n- Signed with permanent key 8e1f3e76... (same key as v1.0.0-v1.0.26). If on v1.0.27 (7dba0577...), back up/sync first, uninstall v1.0.27 once, then install v2.0.0 fresh.",
-    "sizeBytes":  56622116,
-    "versionCode":  30,
-    "title":  "Movin v2.0.0",
-    "apkUrl":  "https://github.com/Habib83205/movin-releases/releases/download/v2.0.0/Movin-v2.0.0.apk"
+  "version": "2.0.1",
+  "versionCode": 31,
+  "title": "Movin v2.0.1",
+  "notes": "- Added owner-initiated local masked SMS debug export under Settings -> Phone Setup & Diagnostics -> Export masked SMS trace.\n- Supports Last 30 days / Last 90 days / All range filters and Posted / Held-back / Blocked toggles (all ON by default).\n- Strictly masks phone, account, and card numbers (first 2 + last 2 digits max), TrxID/Ref (last 2 chars only), OTP/PIN/CVV codes ([OTP]), and detected person names ([NAME]) while keeping amounts, fees, balances, dates, non-phone senders, and wording intact.\n- Exports local .jsonl with non-empty decisionReason for every row, 3-row masked preview + sharing warning, and raw SMS staying inside Room (never uploaded).\n- Signed with permanent key 8e1f3e76... (same key as v2.0.0 and v1.0.0-v1.0.26). If on v1.0.27 (7dba0577...), back up/sync first, uninstall v1.0.27 once, then install v2.0.1 fresh.",
+  "sizeBytes": 56646291,
+  "apkUrl": "https://github.com/Habib83205/movin-releases/releases/download/v2.0.1/Movin-v2.0.1.apk"
 }
