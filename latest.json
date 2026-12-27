@@ -1,8 +1,9 @@
 {
-  "version": "2.0.1",
-  "versionCode": 31,
-  "title": "Movin v2.0.1",
-  "notes": "- Added owner-initiated local masked SMS debug export under Settings -> Phone Setup & Diagnostics -> Export masked SMS trace.\n- Supports Last 30 days / Last 90 days / All range filters and Posted / Held-back / Blocked toggles (all ON by default).\n- Strictly masks phone, account, and card numbers (first 2 + last 2 digits max), TrxID/Ref (last 2 chars only), OTP/PIN/CVV codes ([OTP]), and detected person names ([NAME]) while keeping amounts, fees, balances, dates, non-phone senders, and wording intact.\n- Exports local .jsonl with non-empty decisionReason for every row, 3-row masked preview + sharing warning, and raw SMS staying inside Room (never uploaded).\n- Signed with permanent key 8e1f3e76... (same key as v2.0.0 and v1.0.0-v1.0.26). If on v1.0.27 (7dba0577...), back up/sync first, uninstall v1.0.27 once, then install v2.0.1 fresh.",
-  "sizeBytes": 56646291,
-  "apkUrl": "https://github.com/Habib83205/movin-releases/releases/download/v2.0.1/Movin-v2.0.1.apk"
+  "version": "3.0.0",
+  "versionCode": 33,
+  "title": "Movin v3.0.0",
+  "notes": "- System-wide Apple Liquid Glass UI across navbar, radial menu, bottom sheets, segmented switchers, search bars, filter pills, toggle switches, toasts, Check-this actions, and onboarding (Light + Dark), while keeping money cards solid for crisp readability.\n- Minimalist ANZ Plus-inspired redesign with clean plain-English copy throughout.\n- Living mascot animations, 6 dynamic mood app icons (Normal, Happy, Payday, Low, Angry, Sleepy), and 2x2 Living Mascot home widget.\n- Full TS + Kotlin financial parity with 898-row offline ML SMS classifier and Room double-entry ledger.\n- Universal signed APK (arm64-v8a, armeabi-v7a, x86, x86_64) matching permanent release key 8e1f3e76.",
+  "sizeBytes": 59984405,
+  "sha256": "8747f0e65471a97d3c0a3a58d1631274a85704128bd0a95992698794bb1329fe",
+  "apkUrl": "https://github.com/Habib83205/movin-releases/releases/download/v3.0.0/Movin-v3.0.0.apk"
 }
