@@ -1,9 +1,9 @@
 {
-  "version": "3.0.0",
-  "versionCode": 33,
-  "title": "Movin v3.0.0",
-  "notes": "- System-wide Apple Liquid Glass UI across navbar, radial menu, bottom sheets, segmented switchers, search bars, filter pills, toggle switches, toasts, Check-this actions, and onboarding (Light + Dark), while keeping money cards solid for crisp readability.\n- Minimalist ANZ Plus-inspired redesign with clean plain-English copy throughout.\n- Living mascot animations, 6 dynamic mood app icons (Normal, Happy, Payday, Low, Angry, Sleepy), and 2x2 Living Mascot home widget.\n- Full TS + Kotlin financial parity with 898-row offline ML SMS classifier and Room double-entry ledger.\n- Universal signed APK (arm64-v8a, armeabi-v7a, x86, x86_64) matching permanent release key 8e1f3e76.",
-  "sizeBytes": 59984405,
-  "sha256": "8747f0e65471a97d3c0a3a58d1631274a85704128bd0a95992698794bb1329fe",
-  "apkUrl": "https://github.com/Habib83205/movin-releases/releases/download/v3.0.0/Movin-v3.0.0.apk"
+  "version": "3.0.1",
+  "versionCode": 34,
+  "title": "Movin v3.0.1",
+  "notes": "- Restored electric-blue mascot launch preloader animation on every app open (with tap-to-skip).\n- Restored Reset & Re-Sync All SMS visibly under Settings -> App & data and Settings -> Cloud backup (no Developer Mode needed).\n- Added explicit Previous Month alongside This Month, Last 3M, Last 6M, Last 12M, and All SMS in Reset & Re-Sync.\n- Hardened native in-app updater to compare GitHub /releases/latest directly against latest.json and always pick the newest version.\n- Includes full System-wide Apple Liquid Glass UI (Light & Dark), living mascot, 6 dynamic mood icons, and TS+Kotlin financial parity.",
+  "sizeBytes": 59984702,
+  "sha256": "c50fb3a5cf4fdd679ff1b577deae6c904c2b599a122c299b6dca8587f1b15690",
+  "apkUrl": "https://github.com/Habib83205/movin-releases/releases/download/v3.0.1/Movin-v3.0.1.apk"
 }
